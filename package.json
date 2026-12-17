@@ -1,5 +1,5 @@
 {
-  "name": "magpie-plugin-vs-copilot-byok",
+  "name": "magpie-plugin-visual-studio",
   "version": "0.1.0",
   "description": "Visual Studio 2026 Copilot BYOK model list as a Magpie agent plugin",
   "type": "module",

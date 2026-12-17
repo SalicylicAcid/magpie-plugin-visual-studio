@@ -162,7 +162,7 @@ export function start(input = {}) {
 }
 
 export default {
-  id: "magpie-plugin-vs-copilot-byok",
+  id: "magpie-plugin-visual-studio",
   server: async (input) => {
     start(input);
     return {};

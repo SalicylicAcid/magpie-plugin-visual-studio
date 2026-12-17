@@ -79,6 +79,9 @@ magpie plugin add .
 
 # 或从 GitHub 安装
 magpie plugin add github:SalicylicAcid/magpie-plugin-visual-studio
+
+# 市场收录后也可以直接按包名安装
+magpie plugin add magpie-plugin-visual-studio
 ```
 
 安装后在 Magpie 里重启插件宿主（或在 Plugins 页启用插件），打开 **Agents** 页，
