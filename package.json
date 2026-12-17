@@ -14,7 +14,7 @@
     "LICENSE"
   ],
   "bin": {
-    "magpie-vs-copilot-byok": "./bin/vs-copilot-byok.mjs"
+    "magpie-vs-copilot-byok": "bin/vs-copilot-byok.mjs"
   },
   "scripts": {
     "check": "node --check index.mjs && node --check vs-copilot.agent.js && node --check lib/sync.mjs && node --check lib/vs.mjs && node --check lib/paths.mjs && node --check bin/vs-copilot-byok.mjs",
